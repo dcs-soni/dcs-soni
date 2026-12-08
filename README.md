@@ -18,10 +18,10 @@ Joined GitHub **7** years ago.
 
 | All Time | Last Year | Top Languages (Last Year) |
 | -------- | --------- | ------------------------- |
-| 📦 **93** public repos | 🔥 **3,250** commits | ![TypeScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2045%25) |
-| 🔥 **7,899** commits | 📝 **0** issues | ![JavaScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2041%25) |
-| 📋 **20** issues | 🔀 **922** PRs | ![Python](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%209%25) |
-| 🔀 **2,062** PRs | ![+247,984](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B247%2C984) lines added | ![HCL](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23844FBA&message=HCL%203%25) |
+| 📦 **93** public repos | 🔥 **3,263** commits | ![TypeScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2045%25) |
+| 🔥 **7,916** commits | 📝 **0** issues | ![JavaScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2041%25) |
+| 📋 **20** issues | 🔀 **925** PRs | ![Python](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%209%25) |
+| 🔀 **2,066** PRs | ![+247,984](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B247%2C984) lines added | ![HCL](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23844FBA&message=HCL%203%25) |
 | ⭐ **35** stars | ![-43,006](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-43%2C006) lines removed | ![Go](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%201%25) |
 
 ## 🚀 Current Projects
@@ -53,6 +53,7 @@ Joined GitHub **7** years ago.
 
 <!-- BLOG-POST-LIST:START -->
 
+* [PostgreSQL WAL archiving, atomic staging, and why cp breaks PITR](https://divyanshusoni.com/writing/postgresql-wal-archiving)
 * [Understanding RFC 10008: The HTTP QUERY Method We've Been Waiting For](https://divyanshusoni.com/writing/understanding-rfc-10008-the-http-query-method-weve-been-waiting-for)
 * [What vLLM actually does and why your GPU is wasting memory without it](https://divyanshusoni.com/writing/what-vllm-actually-does)
 * [Building ReflectRAG - What Tutorials Won’t Tell You About RAG](https://divyanshusoni.com/writing/building-reflect-rag)
@@ -62,7 +63,6 @@ Joined GitHub **7** years ago.
 * [The Silent Database Conflict](https://divyanshusoni.com/writing/the-silent-database-conflict)
 * [Subscribers in PKI: Who Actually Uses the Certificates](https://divyanshusoni.com/writing/subscribers-in-pki-who-actually-uses-the-certificates)
 * [Private Certificate Authorities: Building Trust Inside Your Organization](https://divyanshusoni.com/writing/private-certificate-authorities-building-trust-inside-your-organization)
-* [PKI 101: Why Public Key Infrastructure matters](https://divyanshusoni.com/writing/pki-101-why-public-key-infrastructure-matters)
 
 <!-- BLOG-POST-LIST:END -->
 
