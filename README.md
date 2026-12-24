@@ -18,18 +18,19 @@ Joined GitHub **7** years ago.
 
 | All Time | Last Year | Top Languages (Last Year) |
 | -------- | --------- | ------------------------- |
-| 📦 **93** public repos | 🔥 **3,392** commits | ![TypeScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2043%25) |
-| 🔥 **8,100** commits | 📝 **0** issues | ![JavaScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2043%25) |
-| 📋 **20** issues | 🔀 **927** PRs | ![Python](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%209%25) |
-| 🔀 **2,093** PRs | ![+219,458](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B219%2C458) lines added | ![HCL](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23844FBA&message=HCL%203%25) |
-| ⭐ **35** stars | ![-26,748](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-26%2C748) lines removed | ![Go](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%201%25) |
+| 📦 **93** public repos | 🔥 **3,408** commits | ![JavaScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2043%25) |
+| 🔥 **8,120** commits | 📝 **0** issues | ![TypeScript](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2043%25) |
+| 📋 **20** issues | 🔀 **931** PRs | ![Python](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%209%25) |
+| 🔀 **2,099** PRs | ![+219,485](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B219%2C485) lines added | ![HCL](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%23844FBA&message=HCL%203%25) |
+| ⭐ **35** stars | ![-26,756](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-26%2C756) lines removed | ![Go](https://img.shields.io/static/v1?style=plastic&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%201%25) |
 
 ## 🚀 Current Projects
 
+- [assets](https://github.com/dcs-soni/assets) - *No description*
 - [reelm](https://github.com/dcs-soni/reelm) - *A record-and-replay HTTP proxy that makes LLM-powered tests instant, free, an...*
-- [distill](https://github.com/dcs-soni/distill) - *An enterprise-grade microservices platform for extracting structured financia...*
 - [Ascend Academy](https://academyascend.in) - *An automated academy ERP that eliminates administrative work by centralizing ...*
 - [Build Track](https://buildtrack.divyanshusoni.com) - *A multi-tenant construction management platform to streamline projects, budge...*
+- [distill](https://github.com/dcs-soni/distill) - *An enterprise-grade microservices platform for extracting structured financia...*
 - [reflectRAG](https://github.com/dcs-soni/reflectRAG) - *No description*
 - [notion-image-cdn](https://github.com/dcs-soni/notion-image-cdn) - *Image proxy + CDN for Notion-powered websites.*
 - [RAGent](https://github.com/dcs-soni/RAGent) - *Self-Corrective RAG Agent built with LangGraph*
@@ -40,7 +41,6 @@ Joined GitHub **7** years ago.
 - [postmaster](https://github.com/dcs-soni/postmaster) - *A lightweight, secure API testing tool with a built-in CORS proxy server to t...*
 - [cabo](https://github.com/dcs-soni/cabo) - *Real-time multiplayer Cabo card game.*
 - [gitscribe](https://github.com/dcs-soni/gitscribe) - *AI-powered CLI for generating conventional commits, changelogs, and release n...*
-- [assets](https://github.com/dcs-soni/assets) - *No description*
 - [skills](https://github.com/dcs-soni/skills) - *A collection of custom Claude Code Skills to supercharge your development wor...*
 - [upkeep](https://github.com/dcs-soni/upkeep) - *A sleek personal home asset tracker to digitally manage appliance inventories...*
 - [fileguard](https://github.com/dcs-soni/fileguard) - *A file virus scanning API featuring asynchronous queue processing via BullMQ ...*
